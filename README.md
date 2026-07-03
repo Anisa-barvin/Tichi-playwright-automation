@@ -126,5 +126,7 @@ TICHI-AUTOMATION/
 ## Author
 
 ANISABARVIN A
+
 B.Tech Information Technology
+
 Sri Shakthi Institute of Engineering and Technology
