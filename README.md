@@ -89,16 +89,42 @@ Generate Report
 npx playwright show-report
 ```
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
-pages/
-tests/
-utils/
-playwright.config.js
-README.md
+TICHI-AUTOMATION/
+│
+├── Assignment-Documents/
+│   ├── TestCases.xlsx
+│   ├── DefectReport.docx
+│   └── Execution-Report/
+│       ├── Login_Report.jpeg
+│       └── Signup_Report.png
+├── pages/
+│   ├── LoginPage.js
+│   └── SignupPage.js
+│
+├── tests/
+│   ├── login.spec.js
+│   └── signup.spec.js
+│
+├── utils/
+│   └── testData.js
+│
+├── playwright-report/
+│   └── index.html
+│
+├── test-results/
+│
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── playwright.config.js
+└── README.md
 ```
 
 ## Author
 
 ANISABARVIN A
+B.Tech Information Technology
+Sri Shakthi Institute of Engineering and Technology
