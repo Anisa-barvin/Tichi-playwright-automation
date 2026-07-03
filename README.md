@@ -51,7 +51,7 @@ Playwright HTML Report
 
 ## Login Execution Report
 
-![Login Report](Assignment-Documents/Execution-Report/Login_Report.png)
+![Login Report](Assignment-Documents/Execution-Report/Login_Report.jpeg)
 
 ## Signup Execution Report
 
