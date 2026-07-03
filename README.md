@@ -49,6 +49,14 @@ This project automates the Login and Signup workflows of the Tichi web applicati
 
 Playwright HTML Report
 
+## Login Execution Report
+
+![Login Report](Assignment-Documents/Execution-Report/Login_Report.png)
+
+## Signup Execution Report
+
+![Signup Report](Assignment-Documents/Execution-Report/Signup_Report.png)
+
 ## Run Tests
 
 Install dependencies
