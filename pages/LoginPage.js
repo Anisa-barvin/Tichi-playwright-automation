@@ -1,0 +1,76 @@
+class SignupPage {
+
+    constructor(page) {
+
+        this.page = page;
+
+        // Signup fields
+        this.firstName = page.locator('#firstName');
+        this.lastName = page.locator('#lastName');
+        this.mobile = page.locator('#phoneNumber');
+        this.password = page.locator('#password');
+        this.confirmPassword = page.locator('#confirmPassword');
+
+        // Buttons
+        this.signupBtn = page.getByRole('button', { name: 'Sign Up' });
+
+        // Terms checkbox
+        this.termsCheckbox = page.locator('#remember');
+
+        // Password toggle
+        this.passwordEye = page.locator('#password').locator('xpath=following-sibling::button');
+        this.confirmEye = page.locator('#confirmPassword').locator('xpath=following-sibling::button');
+
+        // Validation messages
+        this.firstNameRequired = page.getByText('First name is required');
+        this.passwordRequired = page.getByText('Password is required');
+        this.confirmPasswordRequired = page.getByText('Confirm password is required');
+        this.passwordMismatch = page.getByText('Passwords do not match');
+
+        // Success page
+        this.verifyAccount = page.getByText('Verify your account');
+        this.resendButton = page.getByRole('button', { name: 'Resend Verification' });
+
+    }
+
+    async openSignup(email) {
+
+        await this.page.goto('/login');
+
+        await this.page.locator('#email').fill(email);
+
+        await this.page.locator('button[type="submit"]').click();
+
+    }
+
+    async fillFirstName(name) {
+        await this.firstName.fill(name);
+    }
+
+    async fillLastName(name) {
+        await this.lastName.fill(name);
+    }
+
+    async fillMobile(number) {
+        await this.mobile.fill(number);
+    }
+
+    async fillPassword(password) {
+        await this.password.fill(password);
+    }
+
+    async fillConfirmPassword(password) {
+        await this.confirmPassword.fill(password);
+    }
+
+    async acceptTerms() {
+        await this.termsCheckbox.click();
+    }
+
+    async clickSignup() {
+        await this.signupBtn.click();
+    }
+
+}
+
+module.exports = SignupPage;
